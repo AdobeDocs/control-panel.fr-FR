@@ -7,22 +7,32 @@ feature: Control Panel, Monitoring
 role: Admin
 level: Intermediate
 exl-id: d230aae6-4f0e-4201-bb3c-0e3f83a7c1b8
-TQID: https://experienceleague.adobe.com/qV--ZZUxv3WImUWYbWhboXoO-Hyo1geHtIVvrvwcfMQ
+TQID: 'https://experienceleague.adobe.com/qV--ZZUxv3WImUWYbWhboXoO-Hyo1geHtIVvrvwcfMQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+feature_v2:
+  - id: ae9127b0-c11d-467b-903d-a84cef43f6ed
+    internal-label: Control Panel
+  - id: c5474392-5419-4296-9e41-f6f4ce4f6e9b
+    internal-label: Administration
+subfeature_v2:
+  - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
+    internal-label: Monitoring guidelines
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
-source-git-commit: 06babfad697fb874f2b77c5204e30580c55cd0d1
-workflow-type: ht
-source-wordcount: 787
+    internal-label: Customer experience
+source-git-commit: b2723b0683a305a992b710a37a3e47927e1fb65e
+workflow-type: tm+mt
+source-wordcount: '787'
 ht-degree: 100%
-
 ---
-
 # Identifier les contacts principaux et les événements {#keycontacts-events}
 
 >[!CONTEXTUALHELP]
@@ -76,12 +86,12 @@ Trois types d’événements s’affichent :
 
 * Les **versions** indiquent les déploiements précédents et à venir sur l’instance, en gris et bleu respectivement dans la vue Calendrier. Les détails de l’événement spécifient le type de version associé à chaque déploiement :
 
-   * **[!UICONTROL Disponibilité générale]** : dernier build stable disponible.
-   * **[!UICONTROL Disponibilité limitée]** : déploiement à la demande uniquement.
-   * **[!UICONTROL Release Candidate]** : validée par les ingénieurs Adobe. En attente de relecture pour la production.
-   * **[!UICONTROL Version préliminaire]** : disponibilité anticipée pour les besoins spécifiques des clients.
-   * **[!UICONTROL Plus disponible]** : cette version ne contient aucun problème majeur, mais un build plus récent est disponible avec des correctifs supplémentaires. Une mise à niveau est requise.
-   * **[!UICONTROL Obsolète]** : le build contient des régressions connues. Le build n’est plus pris en charge. La mise à niveau est obligatoire.
+  * **[!UICONTROL Disponibilité générale]** : dernier build stable disponible.
+  * **[!UICONTROL Disponibilité limitée]** : déploiement à la demande uniquement.
+  * **[!UICONTROL Release Candidate]** : validée par les ingénieurs Adobe. En attente de relecture pour la production.
+  * **[!UICONTROL Version préliminaire]** : disponibilité anticipée pour les besoins spécifiques des clients.
+  * **[!UICONTROL Plus disponible]** : cette version ne contient aucun problème majeur, mais un build plus récent est disponible avec des correctifs supplémentaires. Une mise à niveau est requise.
+  * **[!UICONTROL Obsolète]** : le build contient des régressions connues. Le build n’est plus pris en charge. La mise à niveau est obligatoire.
 
 Vous pouvez attribuer un indicateur à un ou plusieurs événements à venir et ainsi en effectuer le suivi. Pour ce faire, cliquez sur le bouton représentant des points de suspension en regard du nom de l’événement.
 

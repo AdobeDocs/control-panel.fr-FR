@@ -7,18 +7,29 @@ feature: Control Panel, Monitoring
 role: Admin
 level: Experienced
 exl-id: 2bd7d2dd-97be-49bb-9f8e-7161d0742bc1
-TQID: https://experienceleague.adobe.com/J0Ck-CM1YCDNPjP-kCGbKXHXQGe34eTi7xYcnCSRabk
+TQID: 'https://experienceleague.adobe.com/J0Ck-CM1YCDNPjP-kCGbKXHXQGe34eTi7xYcnCSRabk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+feature_v2:
+  - id: ae9127b0-c11d-467b-903d-a84cef43f6ed
+    internal-label: Control Panel
+  - id: c5474392-5419-4296-9e41-f6f4ce4f6e9b
+    internal-label: Administration
+subfeature_v2:
+  - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
+    internal-label: Monitoring guidelines
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-source-git-commit: 06babfad697fb874f2b77c5204e30580c55cd0d1
+    internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
+source-git-commit: b2723b0683a305a992b710a37a3e47927e1fb65e
 workflow-type: tm+mt
-source-wordcount: 429
+source-wordcount: '429'
 ht-degree: 100%
-
 ---
-
 # À propos de la surveillance des bases de données {#database-monitoring}
 
 ## À propos des bases de données d’instances {#about-instances-databases}
@@ -37,9 +48,9 @@ Si vous vous êtes abonné aux [alertes par e-mail](../../performance-monitoring
 >id="cp_performancemonitoring_database"
 >title="À propos de la surveillance des bases de données"
 >abstract="Dans cet onglet, vous obtenez des informations en temps réel sur l’utilisation et l’évolution les plus récentes et historiques des bases de données pour chacune de vos instances Campaign."
->additional-url="https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/about-performance-monitoring.html?lang=fr" text="À propos du suivi des performances"
+>additional-url="https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/about-performance-monitoring.html?lang=fr" text="À propos d des performances"
 
-Le Panneau de contrôle permet de surveiller l’utilisation de la base de données pour chacune de vos instances Campaign. Pour ce faire, ouvrez la carte **[!UICONTROL Suivi des performances]**, puis sélectionnez l’onglet **[!UICONTROL Bases de données]**.
+Le Panneau de contrôle permet de surveiller l’utilisation de la base de données pour chacune de vos instances Campaign. Pour ce faire, ouvrez la carte **[!UICONTROL Su des performances]**, puis sélectionnez l’onglet **[!UICONTROL Bases de données]**.
 
 Sélectionnez l’instance de votre choix dans la **[!UICONTROL Liste d’instances]** pour afficher des informations sur la capacité de la base de données et l’espace utilisé pour cette instance.
 
